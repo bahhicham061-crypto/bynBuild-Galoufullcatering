@@ -1,0 +1,105 @@
+﻿GALOU FULL CATERING - INSTALLATION SUR ORDINATEUR WINDOWS
+==========================================================
+
+ETAPE 0 (importante)
+Extrayez TOUT le contenu du zip dans un dossier (clic droit > "Extraire tout",
+ou avec WinRAR : "Extraire ici"). Ne lancez pas les fichiers depuis la fenetre du zip.
+
+OPTION A - Installer (raccourci sur le Bureau)
+1. Double-cliquez sur INSTALLER.bat
+2. Si Windows affiche "Windows a protege votre PC" : "Informations complementaires" puis "Executer quand meme".
+3. Un raccourci "Galou Full Catering" apparait sur le Bureau et dans le menu Demarrer.
+
+OPTION B - Sans installer
+Double-cliquez sur Lancer-Galou.bat : l'application s'ouvre dans sa propre fenetre.
+(Gardez le dossier extrait a un endroit stable, par exemple Documents.)
+
+OPTION C - Creer le raccourci a la main (marche meme si les scripts sont bloques)
+1. Bureau > clic droit > Nouveau > Raccourci.
+2. Emplacement (adaptez le chemin du dossier extrait) :
+   "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --app="file:///C:/Users/VOTRE_NOM/Documents/Galou-Windows-v2/app/index.html"
+   (si Edge n'est pas la, remplacez par le chemin de chrome.exe)
+3. Nom : Galou Full Catering > Terminer.
+
+VOS DONNEES
+Elles sont enregistrees sur cet ordinateur (dossier %LOCALAPPDATA%\GalouFullCatering\Data).
+Exportez une sauvegarde de temps en temps : application > Donnees > Exporter la sauvegarde.
+Pour reprendre vos anciennes donnees : Donnees > Importer une sauvegarde.
+
+DESINSTALLER
+Parametres Windows > Applications > Galou Full Catering.
+
+SI CA NE MARCHE PAS
+Notez le message affiche (ou prenez une photo de l'ecran) et envoyez-le moi.
+
+TELEPHONE ANDROID
+Copiez le fichier Galou-Fournisseurs.html sur le telephone (cable USB, Bluetooth ou messagerie), ouvrez-le avec Chrome,
+puis menu (trois points) > "Ajouter a l'ecran d'accueil". Exportez/Importez la sauvegarde (Donnees) pour echanger les donnees avec l'ordinateur.
+
+
+NOUVEAUTES (v3)
+- Fournisseurs : mode de paiement "A terme" ou "Cash" (bouton Paiement pour le modifier).
+- Livraisons cash : bouton "Valider le paiement" (date, paye par, justificatif PDF joint depuis l'ordinateur). Tout reste modifiable.
+- Tarifs : un fournisseur choisi = son offre seule ; "Tous les fournisseurs" = une feuille par fournisseur (impression, PDF, Excel).
+- La sauvegarde (Donnees > Exporter) inclut maintenant les PDF joints.
+- Livraisons : on peut maintenant ajouter les articles de n'importe quel fournisseur (liste "Autres fournisseurs"). Le prix pris est celui du fournisseur de la livraison, sinon celui du fournisseur d'origine de l'article (modifiable ligne par ligne).
+- L'onglet "Tarifs" s'appelle maintenant "Offre de prix".
+- Articles : le fournisseur est facultatif a la creation. Sans fournisseur, l'article est commun (utilisable pour tous les fournisseurs) ; son prix se saisit dans l'onglet Offre de prix.
+- Fournisseurs cash : champ facultatif "N° CCP ou compte bancaire" a la creation (aussi avec le bouton +), modifiable ensuite depuis la liste, rappele dans la fenetre de paiement et present dans l'export de la liste des fournisseurs.
+- Fournisseurs (a terme ou cash) : numero de telephone facultatif a la creation (aussi avec le bouton +), modifiable depuis la liste, present dans l'export de la liste des fournisseurs et rappele dans la fenetre de paiement.
+
+NOUVEAUTE (v21) - LIVRAISONS EN DOSSIERS
+Onglet Livraisons > "Livraisons effectuees" : un dossier par fournisseur ; ouvrez-le pour voir un sous-dossier par site ;
+ouvrez un site pour voir les livraisons enregistrees (Bon / prix, Modifier, Supprimer, validation du paiement cash).
+Le fil d'Ariane (Fournisseurs > Fournisseur > Site) permet de remonter.
+
+NOUVEAUTE (v23) - SYNCHRONISATION ENTRE DEUX ORDINATEURS
+Onglet Donnees > "Synchronisation entre ordinateurs".
+1. Creez un dossier partage entre les deux ordinateurs (ex. Galou-Sync dans OneDrive / Google Drive / Dropbox, ou dossier reseau Windows).
+2. Sur l'ordinateur qui contient les donnees : Activer la synchronisation > choisir ce dossier.
+3. Sur l'ordinateur vierge : meme chose, meme dossier. Les donnees sont chargees automatiquement.
+Ensuite, tout ce qui est saisi sur l'un apparait sur l'autre en quelques secondes (les deux ordinateurs doivent etre allumes
+et le dossier synchronise). Si Windows redemande l'autorisation au demarrage, cliquez sur "Reprendre" en haut de l'ecran.
+
+NOUVEAUTE (v24) - HORLOGE ET ICONES
+En haut : heure (hh:mm:ss) et date (jj/mm/aaaa) en direct. Chaque bouton de l'en-tete a maintenant une petite icone
+(Fournisseurs = camion, Donnees = cle et boulon, Livraisons = colis, Sites = repere, etc.).
+
+NOUVEAUTE (v25) - HEURE D'ALGERIE ET NAVIGATION AU CLAVIER
+L'horloge affiche toujours l'heure d'Algerie (GMT+1), quel que soit le reglage de l'ordinateur.
+Fleches gauche / droite : passent a la rubrique precedente / suivante et l'ecran change en meme temps
+(Livraisons > Recap mensuel > Situation globale...). Debut / Fin : premiere / derniere rubrique.
+Les fleches ne changent pas de rubrique quand vous ecrivez dans un champ de saisie.
+
+NOUVEAUTE (v26) - HEURE ET DATE REGLABLES
+Cliquez sur l'horloge en haut : choisissez la date et l'heure puis "Enregistrer". L'horloge continue de tourner a partir de
+l'heure choisie (meme apres fermeture de l'application). Un petit crayon apparait a cote de la date quand elle est reglee.
+"Heure automatique" revient a l'heure d'Algerie (GMT+1). La date de livraison par defaut suit cette horloge.
+
+NOUVEAUTE (v27) - LOGO AVEC LE CHAPEAU DE CHEF
+Le G encercle porte maintenant le chapeau de chef (toque) du logo Galou, avec ses plis bien visibles.
+Mis a jour : en-tete, ecran de verrouillage, icone de l'application et raccourci Windows (relancez INSTALLER.bat pour
+renouveler l'icone du Bureau).
+
+NOUVEAUTE (v28) - LOGO GFC
+Le G devient GFC (avec "depuis 1992" sous les lettres, dans l'anneau dore, sous le chapeau de chef).
+Sous "Galou Full Catering", l'en-tete affiche : Prestation de restauration & hotellerie - depuis 1992.
+Icones mises a jour (relancez INSTALLER.bat pour renouveler l'icone du Bureau).
+
+NOUVEAUTE (v29) - SAISIE RAPIDE DES ARTICLES AU CLAVIER (Livraisons)
+Article > Entree > Quantite > Entree > Prix (offre ou facultatif) > Entree > bouton "Ajouter l'article" > Entree > l'article est
+ajoute et le curseur revient sur le champ Article pour le suivant.
+
+NOUVEAUTE (v30) - VIDEO DE DEMONSTRATION
+Onglet Donnees : en haut, "Video de demonstration" (2 min 15 s, avec sous-titres en francais) : navigation aux fleches,
+creation d'un fournisseur / site / articles, saisie rapide des livraisons avec Entree, dossiers fournisseur > site > livraisons,
+recapitulatifs et synchronisation. Fichiers : app\demo.mp4 (et demo.webm de secours), copies par INSTALLER.bat.
+Les dossiers des livraisons ne ramenent plus l'ecran tout en haut : la liste reste a l'ecran.
+
+NOUVEAUTES (v31) - SAISIE DES LIVRAISONS EN PLEIN ECRAN
+- Onglet Livraisons : bouton "Saisir une nouvelle livraison" ; la saisie s'ouvre en plein ecran (Fermer / Enregistrer en bas).
+- Nature de la fourniture : une case de saisie (comme Fournisseur et Site) - tapez les 2 premieres lettres. "+ Nouvelle nature" pour en creer une. Meme chose dans Fournisseurs et Articles.
+- Chaque article du bon : Modifier (article, quantite, prix), Valider, Supprimer completement.
+- "Modifier" une livraison enregistree ouvre aussi ce plein ecran.
+- Recap mensuel > Excel d'un fournisseur choisi : une feuille "Synthese" (montant et part par site) + une feuille par site.
+- Logo : plus grand, ecriture plus nette, cercle dore brillant, rotation gauche-droite (en-tete et ecran du mot de passe).
